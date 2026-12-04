@@ -19,7 +19,7 @@ dependencies = [
 [[package]]
 name = "stalkore-sdk-api"
 version = "0.1.0"
-source = "git+https://github.com/Stalkore/stalkoreSdkApi.git?rev=e0d5a3c9ba07651d1465ea22772f3d93171a76ad#e0d5a3c9ba07651d1465ea22772f3d93171a76ad"
+source = "git+https://github.com/Stalkore/stalkoreSdkApi.git?rev=4c1477c#4c1477ce363f9e3acef45ac14791007256d8b3a2"
 dependencies = [
  "windows-sys",
 ]
