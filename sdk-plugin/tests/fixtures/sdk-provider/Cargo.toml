@@ -7,4 +7,4 @@ publish = false
 name = "sdk"
 crate-type = ["rlib", "cdylib"]
 [dependencies]
-stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "4c1477c" }
+stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "075df35" }

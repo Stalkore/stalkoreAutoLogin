@@ -16,7 +16,7 @@ non_snake_case = "allow"
 
 [target.'cfg(all(windows, target_arch = "x86"))'.dependencies]
 stalkore-autologin = { path = ".." }
-stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "4c1477c" }
+stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "075df35" }
 windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_System_SystemInformation"] }
 
 [dev-dependencies]

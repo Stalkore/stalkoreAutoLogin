@@ -10,4 +10,4 @@ publish = false
 
 [dependencies]
 configparser = "=3.3.0"
-stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "4c1477c" }
+stalkore-sdk-api = { git = "https://github.com/Stalkore/stalkoreSdkApi.git", rev = "075df35" }
